@@ -1,5 +1,5 @@
 {
-  "latest": "12.26.0",
+  "latest": "12.27.0",
   "majors": {
     "0": "0.75.0",
     "1": "1.43.1",
@@ -13,9 +13,26 @@
     "9": "9.15.9",
     "10": "10.34.5",
     "11": "11.25.0",
-    "12": "12.26.0"
+    "12": "12.27.0"
   },
   "releases": {
+    "12.27.0": {
+      "artifacts": {
+        "aarch64-darwin": {
+          "file": "pnpm-darwin-arm64.tar.gz",
+          "hash": "sha256-Qx8veEmPljXO5AVwvZbQaOavZabE0EzdE4x6ya1rMVI="
+        },
+        "aarch64-linux": {
+          "file": "pnpm-linux-arm64.tar.gz",
+          "hash": "sha256-eTqfcR5/rX0T4v6s8sVhoYyGgE2G4s68NaDW8DZzP4o="
+        },
+        "x86_64-linux": {
+          "file": "pnpm-linux-x64.tar.gz",
+          "hash": "sha256-awqv1s6QGCA9yBIYGPAR90qCLbxVwXL5YGH2f54NLgo="
+        }
+      },
+      "date": "2026-12-04"
+    },
     "12.26.0": {
       "artifacts": {
         "aarch64-darwin": {
