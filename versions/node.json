@@ -1,6 +1,6 @@
 {
   "latest": "27.0.0-alpha.0.2.0",
-  "lts": "26.14.0",
+  "lts": "26.15.0",
   "majors": {
     "0": "0.12.18",
     "4": "4.9.1",
@@ -21,11 +21,11 @@
     "19": "19.9.0",
     "20": "20.20.2",
     "21": "21.7.3",
-    "22": "22.23.5",
+    "22": "22.24.0",
     "23": "23.11.1",
-    "24": "24.23.0",
+    "24": "24.24.0",
     "25": "25.9.0",
-    "26": "26.14.0",
+    "26": "26.15.0",
     "27": "27.0.0-alpha.0.2.0"
   },
   "releases": {
@@ -104,6 +104,25 @@
       "date": "2026-10-29",
       "lts": false,
       "npm": "12.1.0"
+    },
+    "26.15.0": {
+      "artifacts": {
+        "aarch64-darwin": {
+          "file": "node-v26.15.0-darwin-arm64.tar.xz",
+          "hash": "sha256-MBulQHrGhQmBRdVC7ry6eZN1lQZNS2WlepQyGCHCzx8="
+        },
+        "aarch64-linux": {
+          "file": "node-v26.15.0-linux-arm64.tar.xz",
+          "hash": "sha256-nluFvPlNAU+heQoyFfnXKXStWDL6n5uUWfoB1BX9MK8="
+        },
+        "x86_64-linux": {
+          "file": "node-v26.15.0-linux-x64.tar.xz",
+          "hash": "sha256-jMouemfo59Ibp5KWOLGMWtHHejIpwRBbaH3RUit8P8Y="
+        }
+      },
+      "date": "2026-12-07",
+      "lts": "Lithium",
+      "npm": "11.21.3"
     },
     "26.14.0": {
       "artifacts": {
@@ -788,6 +807,25 @@
       "date": "2025-10-15",
       "lts": false,
       "npm": "11.6.2"
+    },
+    "24.24.0": {
+      "artifacts": {
+        "aarch64-darwin": {
+          "file": "node-v24.24.0-darwin-arm64.tar.xz",
+          "hash": "sha256-tE3afqi0g/Y0/GiQV1fOP3XyClJGfXSKEt/DZOtgWWA="
+        },
+        "aarch64-linux": {
+          "file": "node-v24.24.0-linux-arm64.tar.xz",
+          "hash": "sha256-HXK2wPlL7TAPRVr3pXw3OxuJnPZ2jFEXazNqIA213jE="
+        },
+        "x86_64-linux": {
+          "file": "node-v24.24.0-linux-x64.tar.xz",
+          "hash": "sha256-4Y9iXFkJZ3OgjqvIieQam0SiZUeMo602RBtm+CFt3hc="
+        }
+      },
+      "date": "2026-12-07",
+      "lts": "Krypton",
+      "npm": "11.21.3"
     },
     "24.23.0": {
       "artifacts": {
@@ -1700,6 +1738,25 @@
       "date": "2024-10-16",
       "lts": false,
       "npm": "10.9.0"
+    },
+    "22.24.0": {
+      "artifacts": {
+        "aarch64-darwin": {
+          "file": "node-v22.24.0-darwin-arm64.tar.xz",
+          "hash": "sha256-+a4/eh9rKCSQSjClybsLnNnvDY+8HxyVRa2qW8jwcbg="
+        },
+        "aarch64-linux": {
+          "file": "node-v22.24.0-linux-arm64.tar.xz",
+          "hash": "sha256-LIBocCmyNss9uDi+Jw4GE5G2zuC/MqyaowOj8VxAUVI="
+        },
+        "x86_64-linux": {
+          "file": "node-v22.24.0-linux-x64.tar.xz",
+          "hash": "sha256-2X9s89zaiqyEAf/BaLDmtt67OHoQgWdS5A5LyI3jP6I="
+        }
+      },
+      "date": "2026-12-07",
+      "lts": "Jod",
+      "npm": "10.9.9"
     },
     "22.23.5": {
       "artifacts": {
