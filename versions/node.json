@@ -1,5 +1,5 @@
 {
-  "latest": "27.0.0-alpha.0.2.0",
+  "latest": "27.0.0-alpha.0.3.0",
   "lts": "26.15.0",
   "majors": {
     "0": "0.12.18",
@@ -26,9 +26,28 @@
     "24": "24.24.0",
     "25": "25.9.0",
     "26": "26.15.0",
-    "27": "27.0.0-alpha.0.2.0"
+    "27": "27.0.0-alpha.0.3.0"
   },
   "releases": {
+    "27.0.0-alpha.0.3.0": {
+      "artifacts": {
+        "aarch64-darwin": {
+          "file": "node-v27.0.0-alpha.0.3.0-darwin-arm64.tar.xz",
+          "hash": "sha256-QrJPm6B00f3s4tFH7E4Ur5s1AC6qYI99S59f7swgV+g="
+        },
+        "aarch64-linux": {
+          "file": "node-v27.0.0-alpha.0.3.0-linux-arm64.tar.xz",
+          "hash": "sha256-i56K5taXhla7HUQv2lNxO5A9SeVY7SVJKiSXfY7ND/E="
+        },
+        "x86_64-linux": {
+          "file": "node-v27.0.0-alpha.0.3.0-linux-x64.tar.xz",
+          "hash": "sha256-PBx5gJ4jJ6vpmIF5Yo/6x427rXNb1eihkBERzBSwexw="
+        }
+      },
+      "date": "2026-12-09",
+      "lts": false,
+      "npm": "12.2.3"
+    },
     "27.0.0-alpha.0.2.0": {
       "artifacts": {
         "aarch64-darwin": {
