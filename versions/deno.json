@@ -1,12 +1,29 @@
 {
-  "latest": "2.9.9",
-  "lts": "2.9.9",
+  "latest": "2.9.10",
+  "lts": "2.9.10",
   "majors": {
     "0": "0.42.0",
     "1": "1.46.3",
-    "2": "2.9.9"
+    "2": "2.9.10"
   },
   "releases": {
+    "2.9.10": {
+      "artifacts": {
+        "aarch64-darwin": {
+          "file": "deno-aarch64-apple-darwin.zip",
+          "hash": "sha256-yiUcw6PlNy1uPkX+iX9hi4W4EJltIzl9XAfCWB59C4U="
+        },
+        "aarch64-linux": {
+          "file": "deno-aarch64-unknown-linux-gnu.zip",
+          "hash": "sha256-G9NROfnAg06bedJRWEEJy+ZFlUJi9jeN4xPa5SfZjiw="
+        },
+        "x86_64-linux": {
+          "file": "deno-x86_64-unknown-linux-gnu.zip",
+          "hash": "sha256-jOY8DylA0BxW0BwkZph2OY8jCKzph5HwZI6ILgnLK2M="
+        }
+      },
+      "date": "2026-12-22"
+    },
     "2.9.9": {
       "artifacts": {
         "aarch64-darwin": {
